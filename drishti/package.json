@@ -1,0 +1,1 @@
+{ "name": "drishti", "version": "1.0.0", "description": "Voice-first AI companion for blind and low-vision people in India", "scripts": { "start": "node server.js" }, "engines": { "node": ">=18" } }

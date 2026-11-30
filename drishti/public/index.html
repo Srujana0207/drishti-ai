@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drishti – voice companion</title>
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<video id="v" playsinline muted hidden aria-hidden="true"></video>
+<input id="f" type="file" accept="image/*" capture="environment" hidden aria-label="Open camera chooser">
+<button id="t" type="button" data-s="idle" aria-label="Drishti. Double tap anywhere to start talking.">
+<div id="ring" aria-hidden="true"></div>
+<div id="st">Tap to start</div>
+<div id="say">Drishti, your voice companion. Tap anywhere to begin.</div>
+<div id="you"></div>
+<div id="demo" hidden role="status">DEMO MODE: the AI service is unavailable. Answers are samples, not real.</div>
+</button>
+<div id="foot">Photos stay in this session only. Notes are a demonstration.</div>
+<script src="js/config.js"></script>
+<script src="js/phrases.js"></script>
+<script src="js/state.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/conversation.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/language.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/app.js"></script>
+</body></html>
